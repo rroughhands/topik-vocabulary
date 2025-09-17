@@ -1,0 +1,52 @@
+[
+  {
+    "hangul": "안녕하세요",
+    "romanization": "annyeonghaseyo",
+    "spanish": "Hola (formal)",
+    "english": "Hello (formal)",
+    "example": "Spanish: 안녕하세요, 저는 마리아입니다. (Hola, soy María) | English: 안녕하세요, 저는 마리아입니다. (Hello, I am Maria)",
+    "level": "básico",
+    "category": "Expresiones comunes / cortesías / saludos",
+    "difficulty": 1
+  },
+  {
+    "hangul": "사과",
+    "romanization": "sagwa",
+    "spanish": "manzana",
+    "english": "apple",
+    "example": "Spanish: 사과를 좋아해요. (Me gustan las manzanas) | English: 사과를 좋아해요. (I like apples)",
+    "level": "básico",
+    "category": "Comida / bebida / platos tradicionales",
+    "difficulty": 1
+  },
+  {
+    "hangul": "학교",
+    "romanization": "hakgyo",
+    "spanish": "escuela",
+    "english": "school",
+    "example": "Spanish: 학교에 가요. (Voy a la escuela) | English: 학교에 가요. (I go to school)",
+    "level": "básico",
+    "category": "Educación / escuela / profesiones",
+    "difficulty": 1
+  },
+  {
+    "hangul": "집",
+    "romanization": "jip",
+    "spanish": "casa",
+    "english": "house",
+    "example": "Spanish: 집에 있어요. (Estoy en casa) | English: 집에 있어요. (I am at home)",
+    "level": "básico",
+    "category": "Direcciones / lugares / espacios",
+    "difficulty": 1
+  },
+  {
+    "hangul": "물",
+    "romanization": "mul",
+    "spanish": "agua",
+    "english": "water",
+    "example": "Spanish: 물을 마셔요. (Bebo agua) | English: 물을 마셔요. (I drink water)",
+    "level": "básico",
+    "category": "Comida / bebida / platos tradicionales",
+    "difficulty": 1
+  }
+]
